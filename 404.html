@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eQUGtPhNb5aJUjCQH5fNO0NZJ8KZQ/fn9OC6A8GYph0='; style-src 'self' 'sha256-oZ6JMAideAebT/9fkS5PNHjzHIyejmbTqw1b4Cyedos='; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eQUGtPhNb5aJUjCQH5fNO0NZJ8KZQ/fn9OC6A8GYph0='; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
   <title>404 | Sañyam Kumar</title>
   <meta name="description" content="This page doesn't exist. It's not you, it's me." />
   <meta name="robots" content="noindex" />
@@ -23,183 +23,6 @@
 
   <link rel="preload" href="/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/css/main.css" />
-  <style>
-    /* One screen, no scroll */
-    body.notfound {
-      height: 100vh;
-      height: 100dvh;
-      overflow: hidden;
-    }
-
-    .notfound main {
-      min-height: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding-block: 1.5rem;
-    }
-
-    .notfound .group {
-      margin-top: clamp(1.5rem, 5vh, 3rem);
-    }
-
-    @media (max-width: 560px) {
-      .notfound main {
-        padding-block: 1.5rem 1.25rem;
-      }
-
-      .notfound .greeting {
-        margin-bottom: 0.5rem;
-        font-size: 0.8125rem;
-      }
-
-      .notfound h1 {
-        font-size: 2rem;
-      }
-
-      .notfound .lede {
-        margin-top: 1rem;
-        font-size: 0.8125rem;
-        line-height: 1.6;
-      }
-
-      .notfound .callout {
-        margin-top: 1rem;
-        padding-left: 0.75rem;
-        font-size: 0.75rem;
-        line-height: 1.55;
-      }
-
-      .notfound .group {
-        margin-top: 1.5rem;
-      }
-
-      .notfound .group h2 {
-        padding-bottom: 0.5rem;
-        font-size: 0.75rem;
-      }
-
-      .notfound .prose {
-        padding-top: 0.75rem;
-        font-size: 0.8125rem;
-        line-height: 1.6;
-      }
-    }
-
-    /* Short phones (e.g. iPhone SE): tighten everything to stay on one screen */
-    @media (max-width: 560px) and (max-height: 700px) {
-      .notfound main {
-        padding-block: 0.75rem;
-      }
-
-      .notfound h1 {
-        font-size: 1.625rem;
-      }
-
-      .notfound .lede,
-      .notfound .prose {
-        font-size: 0.75rem;
-        line-height: 1.5;
-      }
-
-      .notfound .lede {
-        margin-top: 0.625rem;
-      }
-
-      .notfound .group {
-        margin-top: 0.875rem;
-      }
-
-      .notfound .group h2 {
-        padding-bottom: 0.375rem;
-      }
-
-      .notfound .prose {
-        padding-top: 0.5rem;
-      }
-
-      .notfound .callout {
-        font-size: 0.6875rem;
-        line-height: 1.45;
-      }
-
-      .page .footer {
-        margin-top: 0.5rem;
-        padding-bottom: 1.25rem;
-      }
-    }
-
-    /* Short screens of any width (landscape phones, small windows) */
-    @media (max-height: 560px) {
-      .notfound .topbar {
-        padding-top: calc(clamp(0.75rem, 2vw, 1.25rem) + 0.5rem);
-      }
-
-      .notfound main {
-        padding-block: 0.5rem;
-      }
-
-      .notfound .greeting {
-        margin-bottom: 0.25rem;
-        font-size: 0.75rem;
-      }
-
-      .notfound h1 {
-        font-size: 1.5rem;
-      }
-
-      .notfound .lede,
-      .notfound .prose {
-        font-size: 0.75rem;
-        line-height: 1.5;
-      }
-
-      .notfound .lede {
-        margin-top: 0.5rem;
-      }
-
-      .notfound .group {
-        margin-top: 0.75rem;
-      }
-
-      .notfound .group h2 {
-        padding-bottom: 0.25rem;
-        font-size: 0.75rem;
-      }
-
-      .notfound .prose {
-        padding-top: 0.5rem;
-      }
-
-      .notfound .callout {
-        margin-top: 0;
-        font-size: 0.6875rem;
-        line-height: 1.45;
-      }
-
-      /* Clear the decorative frame, which sits this far in from the edge */
-      .notfound .footer {
-        margin-top: 0;
-        padding-bottom: calc(clamp(0.75rem, 2vw, 1.25rem) + 0.5rem);
-      }
-    }
-
-    /* Very short screens: drop the section heading to make room */
-    @media (max-height: 480px) {
-      .notfound .group h2 {
-        display: none;
-      }
-
-      .notfound .prose {
-        padding-top: 0;
-      }
-
-      .notfound .lede,
-      .notfound .prose {
-        line-height: 1.4;
-      }
-    }
-  </style>
 </head>
 
 <body class="page notfound">
@@ -228,42 +51,26 @@
   </header>
 
   <main>
-    <p class="greeting"><span class="slash">//</span>error <span class="sep" aria-hidden="true">·</span> 404</p>
-    <h1>Page not found<svg class="h1-icon broken" viewBox="0 0 24 24" aria-hidden="true">
-        <g class="half-a">
-          <path d="M5 12V4a2 2 0 0 1 2-2h8l4 4v6l-2-1-2 1.5-2.5-2-2.5 2-2.5-2Z" />
-          <path d="M15 2v4h4M8.5 7h5" />
-        </g>
-        <g class="half-b">
-          <path d="M5 12l2.5-1.5 2.5 2 2.5-2 2.5 2 2-1.5 2 1v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z" />
-          <path d="M8.5 17.5h7" />
-        </g>
-      </svg></h1>
-    <p class="lede">
-      I looked everywhere. The repo. The backups. My downloads folder. My
-      <em>other</em> downloads folder. Who has two downloads folders? I have
-      two downloads folders! The page exists in my memory. Unfortunately,
-      memory is not a deployment strategy.
-    </p>
-
-    <section class="group" aria-labelledby="g-next">
-      <h2 id="g-next">so where do you go now?</h2>
-      <p class="prose">
-        What's the deal with 404 pages? You click a link, you expect a page.
-        The <a href="/">home page</a>? Still there. Never left. My
-        <a href="/open-source/">open source work</a>? Exists. I checked. And
-        if a link on this site sent you here, I want names:
-        <a href="mailto:sanyamkumar@duck.com?subject=Broken%20link%20on%20sanyam.dev">sanyamkumar@duck.com</a>.
-      </p>
-    </section>
+      <div class="torn-error" role="img" aria-label="404 error, page not found">
+        <svg class="torn-page" viewBox="0 0 420 390" aria-hidden="true">
+          <path class="torn-page-shadow" d="M118 354c56 18 128 18 184 0-55 27-129 27-184 0Z" />
+          <g class="torn-page-half torn-page-top">
+            <path d="M92 190V54c0-15 12-27 27-27h163l56 56v107l-27-16-29 25-31-29-31 29-32-29-32 29-35-29-29 10Z" />
+            <path d="M282 27v56h56M143 103h89M143 137h58" />
+          </g>
+          <g class="torn-page-half torn-page-bottom">
+            <path d="M92 190l29-16 32 29 31-29 31 29 32-29 31 29 30-19 30 6v143c0 15-12 27-27 27H119c-15 0-27-12-27-27Z" />
+            <path d="M143 285h106M143 319h74" />
+          </g>
+        </svg>
+        <strong data-text="404 ERROR">404 ERROR</strong>
+      </div>
+      <p class="notfound-note">This page appears to be unavailable.</p>
+      <nav class="notfound-actions" aria-label="404 page links">
+        <a class="notfound-home" href="/">← back home</a>
+        <a class="notfound-report" href="mailto:sanyamkumar@duck.com?subject=Broken%20link%20on%20sanyam.dev">report page ↗</a>
+      </nav>
   </main>
-
-  <footer class="footer">
-    <p class="callout">
-      <strong>Schrödinger's page:</strong> it exists, it doesn't exist. Pick
-      one! You can't have it both ways. Well, you can, until you click the link.
-    </p>
-  </footer>
 
   <script src="/script.js" defer></script>
 </body>
