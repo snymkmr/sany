@@ -652,18 +652,6 @@ h1 {
   color: var(--text);
 }
 
-.navlink[aria-current="page"]::before {
-  content: "";
-  position: absolute;
-  left: -0.7rem;
-  top: 50%;
-  width: 4px;
-  height: 4px;
-  margin-top: -2px;
-  border-radius: 50%;
-  background: var(--accent);
-}
-
 /* Inner pages (open source, privacy) ****************************** */
 
 .page main {
