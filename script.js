@@ -34,6 +34,19 @@ if (toggle) {
 /* Rotating multilingual greeting */
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+/* Pause button for the animations on the home page */
+const motionToggle = document.querySelector(".motion-toggle");
+const motionPaused = () => root.dataset.motion === "paused";
+if (motionToggle && !reduceMotion) {
+  motionToggle.hidden = false;
+  motionToggle.addEventListener("click", () => {
+    const paused = !motionPaused();
+    root.dataset.motion = paused ? "paused" : "playing";
+    motionToggle.setAttribute("aria-label", paused ? "Play animations" : "Pause animations");
+    root.dispatchEvent(new Event("motionchange"));
+  });
+}
+
 const rotate = (el, words, period) => {
   const wrap = document.createElement("span");
   wrap.className = "wrap";
@@ -53,6 +66,7 @@ const rotate = (el, words, period) => {
   let index = 0;
   let count = 0;
   let deleting = false;
+  let timer = 0;
 
   const tick = () => {
     const full = glyphs[index % glyphs.length];
@@ -72,8 +86,22 @@ const rotate = (el, words, period) => {
       index++;
       delay = 400;
     }
-    setTimeout(tick, delay);
+    timer = setTimeout(tick, delay);
   };
+
+  // Paused: rest on the whole word, then carry on from there
+  root.addEventListener("motionchange", () => {
+    clearTimeout(timer);
+    if (!motionPaused()) {
+      timer = setTimeout(tick, 400);
+      return;
+    }
+    const full = glyphs[index % glyphs.length];
+    count = full.length;
+    deleting = true;
+    wrap.textContent = full.join("");
+    el.classList.remove("typing");
+  });
 
   tick();
 };
@@ -100,7 +128,8 @@ if (glow && !reduceMotion && window.matchMedia("(hover: hover)").matches) {
   });
 }
 
-/* No scroll, at any screen size: shrink everything until it fits */
+/* No scroll where possible: shrink everything a little until it fits.
+   If that would make the text too small to read, let the page scroll. */
 const main = document.querySelector(".home main");
 if (main) {
   const h1 = main.querySelector("h1");
@@ -132,11 +161,21 @@ if (main) {
   // scales with the root font size, so the first measurement predicts the
   // answer closely. Bisect only a narrow bracket around that guess (falling
   // back to the full range if the guess is off), to 0.4% precision.
+  const MIN_FIT = 0.9;
   const fit = () => {
+    root.classList.remove("scrolls");
     apply(1);
     const r = room();
     if (r >= 1) return;
-    let lo = 0.35;
+    apply(MIN_FIT);
+    if (!fits()) {
+      // Only the headline still has to shrink, to fit the width
+      root.classList.add("scrolls");
+      apply(1);
+      if (h1) root.style.setProperty("--fit", Math.min(1, (h1.clientWidth - 1) / h1.scrollWidth));
+      return;
+    }
+    let lo = MIN_FIT;
     let hi = 1;
     const guessHi = Math.min(hi, r * 1.08);
     const guessLo = Math.max(lo, r * 0.92);
@@ -378,7 +417,7 @@ if (face && look) {
   let lastPeek = -Infinity;
   greeting?.addEventListener("greeting", () => {
     const now = performance.now();
-    if (calm.matches || peeking || document.hidden) return;
+    if (calm.matches || motionPaused() || peeking || document.hidden) return;
     if (now - lastMove < IDLE_MS || now - lastPeek < 5000) return;
     if (Math.random() > PEEK_CHANCE) return;
     lastPeek = now;

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eQUGtPhNb5aJUjCQH5fNO0NZJ8KZQ/fn9OC6A8GYph0='; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+  <title>Cookies | Sañyam Kumar</title>
+  <meta name="description" content="How sanyam.dev uses cookies and browser storage." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://sanyam.dev/cookies/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sañyam Kumar" />
+  <meta property="og:locale" content="en_CA" />
+  <meta property="og:title" content="Cookies — Sañyam Kumar" />
+  <meta property="og:description" content="How sanyam.dev uses cookies and browser storage." />
+  <meta property="og:url" content="https://sanyam.dev/cookies/" />
+  <meta property="og:image" content="https://sanyam.dev/meta.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="1200" />
+  <meta property="og:image:alt" content="Sañyam Kumar — Lead Software Engineer, sanyam.dev" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Cookies — Sañyam Kumar" />
+  <meta name="twitter:description" content="How sanyam.dev uses cookies and browser storage." />
+  <meta name="twitter:image" content="https://sanyam.dev/meta.jpg" />
+  <meta name="twitter:image:alt" content="Sañyam Kumar — Lead Software Engineer, sanyam.dev" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+
+  <script>
+    try {
+      var t = localStorage.getItem("theme-preference");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+
+  <link rel="preload" href="../fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+
+<body class="page">
+  <div class="backdrop" aria-hidden="true">
+    <div class="grid"></div>
+    <div class="glow"></div>
+    <div class="grain"></div>
+  </div>
+  <div class="frame" aria-hidden="true">
+    <i></i><i></i><i></i><i></i>
+  </div>
+
+  <header class="topbar">
+    <a class="mark" href="/" aria-label="sanyam.dev home">sanyam.dev</a>
+    <div class="topnav">
+      <a class="navlink" href="/cookies/" aria-current="page">cookies</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <p class="greeting"><span class="slash">//</span>cookies <span class="sep" aria-hidden="true">·</span> effective Dec 26, 2026</p>
+    <h1>Cookies</h1>
+    <p class="lede">
+      This website sets no cookies. It saves one setting in your browser, and
+      only if you use the light/dark switch.
+    </p>
+
+    <section class="group" aria-labelledby="g-stored">
+      <h2 id="g-stored"><span class="count">01</span>what is stored</h2>
+      <p class="prose">
+        The setting is called <code>theme-preference</code> and its value is
+        <code>light</code> or <code>dark</code>. It is kept in your browser's local
+        storage so that the site looks the way you chose next time. It doesn't
+        identify you and is never sent to me.
+      </p>
+      <p class="prose">
+        It stays until you clear it. To remove it, clear the site data for sanyam.dev
+        in your browser's settings.
+      </p>
+    </section>
+
+    <section class="group" aria-labelledby="g-banner">
+      <h2 id="g-banner"><span class="count">02</span>why there is no cookie banner</h2>
+      <p class="prose">
+        There is nothing to accept or reject. The site has no analytics, advertising
+        or third-party content, and it stores the setting above only when you ask it
+        to by using the switch.
+      </p>
+    </section>
+
+    <section class="group" aria-labelledby="g-blog">
+      <h2 id="g-blog"><span class="count">03</span>my blog is different</h2>
+      <p class="prose">
+        My blog (blog.sanyam.dev) runs on Hashnode, and pages there do set cookies.
+        When I checked on Dec 26, 2026, they came from Google Analytics
+        (<code>_ga</code>), Google Ads (<code>_gcl_au</code>) and PostHog
+        (<code>ph_…_posthog</code>). See
+        <a href="https://hashnode.com/privacy-policy" target="_blank" rel="noopener noreferrer">Hashnode's privacy policy</a>.
+      </p>
+    </section>
+
+    <section class="group" aria-labelledby="g-contact">
+      <h2 id="g-contact"><span class="count">04</span>contact</h2>
+      <p class="prose">
+        Questions? Email <a href="mailto:sanyamkumar@duck.com">sanyamkumar@duck.com</a>. The
+        <a href="/privacy/">privacy page</a> covers everything else.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <nav class="links" aria-label="Site">
+      <a href="/"><sup>←</sup>home</a>
+      <a href="/open-source/">open source</a>
+      <a href="/privacy/">privacy</a>
+      <a href="/terms/">terms</a>
+    </nav>
+  </footer>
+
+  <script src="../script.js" defer></script>
+</body>
+
+</html>

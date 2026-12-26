@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eQUGtPhNb5aJUjCQH5fNO0NZJ8KZQ/fn9OC6A8GYph0='; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
   <title>Privacy | Sañyam Kumar</title>
-  <meta name="description" content="Privacy information for sanyam.dev, the Anya VS Code extensions and the strip-accents npm package." />
+  <meta name="description" content="Privacy information for sanyam.dev, my blog, the Anya VS Code extensions, the QRious browser extension and the strip-accents npm package." />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="Sañyam Kumar" />
   <meta property="og:locale" content="en_CA" />
   <meta property="og:title" content="Privacy — Sañyam Kumar" />
-  <meta property="og:description" content="Privacy information for sanyam.dev, the Anya VS Code extensions and the strip-accents npm package." />
+  <meta property="og:description" content="Privacy information for sanyam.dev, my blog, the Anya VS Code extensions, the QRious browser extension and the strip-accents npm package." />
   <meta property="og:url" content="https://sanyam.dev/privacy/" />
   <meta property="og:image" content="https://sanyam.dev/meta.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Sañyam Kumar — Lead Software Engineer, sanyam.dev" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Privacy — Sañyam Kumar" />
-  <meta name="twitter:description" content="Privacy information for sanyam.dev, the Anya VS Code extensions and the strip-accents npm package." />
+  <meta name="twitter:description" content="Privacy information for sanyam.dev, my blog, the Anya VS Code extensions, the QRious browser extension and the strip-accents npm package." />
   <meta name="twitter:image" content="https://sanyam.dev/meta.jpg" />
   <meta name="twitter:image:alt" content="Sañyam Kumar — Lead Software Engineer, sanyam.dev" />
   <link rel="icon" href="../favicon.ico" sizes="any" />
@@ -68,7 +68,7 @@
   </header>
 
   <main>
-    <p class="greeting"><span class="slash">//</span>privacy <span class="sep" aria-hidden="true">·</span> effective Nov 8, 2026</p>
+    <p class="greeting"><span class="slash">//</span>privacy <span class="sep" aria-hidden="true">·</span> effective Dec 26, 2026</p>
     <h1>Privacy<svg class="h1-icon lock" viewBox="0 0 24 24" aria-hidden="true">
         <g class="shackle"><path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
         <g class="body">
@@ -77,20 +77,20 @@
         </g>
       </svg></h1>
     <p class="lede">
-      This page covers my projects that link here: my websites, my VS Code
-      extensions (AnyaPDF, AnyaXML, AnyaCSV, AnyaJSON), and my npm package
-      (strip-accents).
+      This page covers this website, my blog, my VS Code extensions (AnyaPDF,
+      AnyaXML, AnyaCSV, AnyaJSON), my browser extension (QRious) and my npm
+      package (strip-accents).
     </p>
 
     <section class="tldr" aria-labelledby="g-short">
       <h2 id="g-short" class="tldr-label">The short version</h2>
       <p>
-        My extensions process your files locally in VS Code. They do not send
+        My VS Code extensions process your files locally. They do not send
         your document contents or usage data to me. Large-file previews and
         checks read files directly from disk. The extensions have no accounts,
         ads, or telemetry that they send to me.
       </p>
-      <ul class="promises" aria-label="At a glance">
+      <ul class="promises" aria-label="My extensions at a glance">
         <li>runs locally</li>
         <li>no telemetry sent to me</li>
         <li>no accounts</li>
@@ -156,6 +156,17 @@
             fit-to-width settings in VS Code's own storage.
           </p>
         </li>
+        <li class="project">
+          <div class="head">
+            <h3>QRious</h3>
+            <span class="tag">Chrome · Edge · Brave</span>
+          </div>
+          <p>
+            Reads the address of the page or link you choose and draws the QR code
+            on your device. It makes no network requests. A right-clicked link is
+            held in the browser's temporary session storage until its code opens.
+          </p>
+        </li>
       </ul>
       <p class="callout">
         <strong>Note:</strong> VS Code itself may collect telemetry based on your
@@ -166,20 +177,50 @@
     <section class="group" aria-labelledby="g-site">
       <h2 id="g-site"><span class="count">02</span>this website</h2>
       <p class="prose">
-        This website (sanyam.dev) remembers your light/dark theme in your browser.
-        Everything it needs, fonts included, is served from sanyam.dev itself, so
-        your browser doesn't contact any other site unless you follow a link.
-        My hosting provider may log technical request data to run and protect the
-        site. No analytics or advertising on this site.
+        This website (sanyam.dev) sets no cookies and has no forms, accounts,
+        analytics or advertising. If you use the light/dark switch, your choice is
+        saved in your own browser and is never sent to me. The
+        <a href="/cookies/">cookie policy</a> has the details.
+      </p>
+      <p class="prose">
+        Everything the site needs, fonts included, is served from sanyam.dev
+        itself, so your browser doesn't contact any other site unless you follow
+        a link. The site is hosted by Vercel, which processes technical request
+        data, such as your IP address, approximate location and browser type, to
+        deliver and protect it. Vercel may process that data outside your country,
+        including in the United States. See
+        <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer">Vercel's privacy notice</a>.
+      </p>
+    </section>
+
+    <section class="group" aria-labelledby="g-blog">
+      <h2 id="g-blog"><span class="count">03</span>my blog</h2>
+      <p class="prose">
+        My blog (blog.sanyam.dev) runs on Hashnode and works differently from this
+        website. Pages there load analytics and advertising tools, including Google
+        Analytics, Google Ads and PostHog, which store cookies and similar
+        identifiers in your browser. See
+        <a href="https://hashnode.com/privacy-policy" target="_blank" rel="noopener noreferrer">Hashnode's privacy policy</a>.
+        You can block these with your browser's privacy settings.
       </p>
     </section>
 
     <section class="group" aria-labelledby="g-contact">
-      <h2 id="g-contact"><span class="count">03</span>contact</h2>
+      <h2 id="g-contact"><span class="count">04</span>contact and your choices</h2>
       <p class="prose">
-        Questions about this page or a project's practices? Email
-        <a href="mailto:sanyamkumar@duck.com">sanyamkumar@duck.com</a>.
-        I only use what you send to reply.
+        I'm Sañyam Kumar, and I'm responsible for the personal information
+        described here. For questions about this page or a project's practices,
+        email <a href="mailto:sanyamkumar@duck.com">sanyamkumar@duck.com</a>.
+      </p>
+      <p class="prose">
+        If you email me, I receive your address and whatever you write. I only use
+        it to reply, and I don't sell it or add you to a mailing list. That
+        address is a DuckDuckGo forwarding address, so your message passes through
+        DuckDuckGo and my email provider. You can ask me to show you, correct or
+        delete what I hold about you.
+      </p>
+      <p class="prose">
+        If I change this page, I'll update the date at the top.
       </p>
     </section>
   </main>
@@ -188,6 +229,8 @@
     <nav class="links" aria-label="Site">
       <a href="/"><sup>←</sup>home</a>
       <a href="/open-source/">open source</a>
+      <a href="/terms/">terms</a>
+      <a href="/cookies/">cookies</a>
     </nav>
   </footer>
 
